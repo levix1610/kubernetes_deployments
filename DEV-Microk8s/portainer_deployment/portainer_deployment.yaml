@@ -19,7 +19,7 @@ spec:
       serviceAccountName: portainer-sa-cluster-admin
       containers:
       - name: portainer
-        image: portainer/portainer-ce:2.45.4 #(updated 11/19/26)
+        image: portainer/portainer-ce:2.45.5 #(updated 12/10/26)
         ports:
         - name: http
           containerPort: 9000
